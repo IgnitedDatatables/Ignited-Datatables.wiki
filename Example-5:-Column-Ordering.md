@@ -1,6 +1,6 @@
 For more information about column ordering, check [[http://datatables.net/examples/server_side/column_ordering.html]]
 
-## with Basic Usage (no $option defined)  
+## Basic Usage (no $option defined)  
 [[Example 1: Basic Usage]]    
 ```   
       'aoColumns'      : 
