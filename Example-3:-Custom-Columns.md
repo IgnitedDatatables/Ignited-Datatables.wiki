@@ -1,12 +1,16 @@
 ### Controller setup
 $options["custom_columns"] is an array that contains definations for custom columns. It is going to "function generate" as 4th segment.
 
-to add "Edit" and "Delete" links :   
+You can add custom columns basicly like this :   
+  `$custom_columns["delete"] = array("<a href='#'>Delete</a>");`      
+  `$options["custom_columns"] = $custom_columns;`  
+
+to add "Edit" and "Delete" links with some values from the table (for example from id column) :   
   `$custom_columns["edit"] = array("<a href='pages/edit/$1'>Edit</a>",array("id"));`    
   `$custom_columns["delete"] = array("<a href='pages/delete/$1'>Delete</a>",array("id"));`     
   `$options["custom_columns"] = $custom_columns;`	   
 
-to add another custom column : (it returns like: `<a href='user/profile/423'>User_423</a>` )                 
+to add another custom column with 2var : (it returns like: `<a href='user/profile/423'>User_423</a>` )                 
   `$custom_columns["delete"] = array("<a href='user/profile/$1'>$2</a>",array("id", "username"));`   
   `$options["custom_columns"] = $custom_columns;`  
    
