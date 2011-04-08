@@ -50,6 +50,8 @@ You can check [[http://www.datatables.net/examples/]] for more spesific informat
         <th>Name</th>
         <th>Age</th>
         <th>Gender</th>
+        <th>Edit</th>
+        <th>Delete</th>
       </tr>
     </thead>
     <tbody>
