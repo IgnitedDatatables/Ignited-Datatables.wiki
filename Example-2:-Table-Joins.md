@@ -1,5 +1,5 @@
 ### Controller setup
-$options["jointables"] is an array that contains which tables and columns will add. It is going to "function generate" as 4th segment.
+$options["jointables"] is an array that contains which tables and columns will be added. It is going to "function generate" as 4th segment.
 
  $join["tablename"]["columns"] = array("column1", "column2");   
  $join["tablename"]["fk"] = "test.id = tablename.id";   
