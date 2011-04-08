@@ -2,7 +2,7 @@ Ignited Datatables is a wrapper class/library based on the native Datatables ser
 
 
 ## Installation
-To install the library, copy the libraries/datatables.php file into your /system/application/libraries folder.
+To install the library, copy the libraries/datatables.php file into your application/libraries folder.
 
 ## Usage
 [[Example 1: Basic Usage]]  
