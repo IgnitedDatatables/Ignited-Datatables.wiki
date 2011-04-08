@@ -10,6 +10,7 @@ To install the library, copy the libraries/datatables.php file into your applica
 [[Example 2: Table Joins]]  
 [[Example 3: Custom Columns]]    
 [[Example 4: Custom Filter]]    
+[[Example 5: Column Ordering]]    
 
 ## Requirements
 Codeigniter 2.0+,  
