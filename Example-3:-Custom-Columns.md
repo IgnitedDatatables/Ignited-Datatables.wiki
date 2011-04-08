@@ -41,6 +41,9 @@ Example:
 ### View setup
 You can check [[http://www.datatables.net/examples/]] for more spesific information about setting html and javascript.
 
+It is recommended that defining as { 'bSortable' : false } for custom columns in order to prevent errors
+
+
 ```   
 <div id="dt_example">
   <table id="test" class="display">
@@ -79,8 +82,8 @@ You can check [[http://www.datatables.net/examples/]] for more spesific informat
         null,
         null,
         null,
-        null,
-        null
+        { 'bSortable'   : false },
+        { 'bSortable'   : false }
       ],
       'fnServerData': function(sSource, aoData, fnCallback)
       {
