@@ -6,9 +6,9 @@ To install the library, copy the libraries/datatables.php file into your /system
 
 ## Usage
 [[Example 1: Basic Usage]]  
-[[Example 2: Table Joins]] 
-[[Example 3: Custom Columns]]
-[[Example 4: Custom Filter]]
+[[Example 2: Table Joins]]  
+[[Example 3: Custom Columns]]  
+[[Example 4: Custom Filter]]  
 
 ## Requirements
 Codeigniter 2.0+,  
