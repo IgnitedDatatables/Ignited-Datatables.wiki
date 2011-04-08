@@ -2,7 +2,7 @@
 $options["custom_filter"] is a string that contains defination for custom filtering. It is going to "function generate" as 4th segment.
 
 `$options["custom_filter"] = "pages.category = 'PC'";`   
-or
+or    
 `$options["custom_filter"] = "users_groups.id = '4'";`  
 
 Example:
