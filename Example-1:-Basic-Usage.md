@@ -1,3 +1,29 @@
+
+### Controller setup
+
+```   
+<?php if(!defined("BASEPATH")) exit("No direct script access allowed");
+  class Welcome extends Controller
+  {
+    public function __construct()
+    {
+      parent::__construct();
+    }
+    public function listener()
+    {
+      $table = "test";
+      $columns = array("id", "name", "age", "gender");
+      $index = "id";
+      $this->load->library("Datatables");
+      $data['result'] = $this->datatables->generate($table, $columns, $index);
+      $this->load->view('ajax', $data);
+    }
+  }
+?>  
+
+```
+
+
 ### View setup
 You can check [[http://www.datatables.net/examples/]] for more spesific information about setting html and javascript.
 ```   
@@ -51,28 +77,4 @@ You can check [[http://www.datatables.net/examples/]] for more spesific informat
     });
   });
 </script>  
-```
-
-### Controller setup
-
-```   
-<?php if(!defined("BASEPATH")) exit("No direct script access allowed");
-  class Welcome extends Controller
-  {
-    public function __construct()
-    {
-      parent::__construct();
-    }
-    public function listener()
-    {
-      $table = "test";
-      $columns = array("id", "name", "age", "gender");
-      $index = "id";
-      $this->load->library("Datatables");
-      $data['result'] = $this->datatables->generate($table, $columns, $index);
-      $this->load->view('ajax', $data);
-    }
-  }
-?>  
-
 ```
