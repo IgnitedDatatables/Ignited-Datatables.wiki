@@ -1,4 +1,3 @@
-
 ### Controller setup
 $options["jointables"] is an array that contains which tables and columns will add. It is going to "function generate" as 4th segment.
 
@@ -48,6 +47,8 @@ You can check [[http://www.datatables.net/examples/]] for more spesific informat
         <th>Name</th>
         <th>Age</th>
         <th>Gender</th>
+        <th>Group Name</th>
+        <th>Another Column</th>
       </tr>
     </thead>
     <tbody>
