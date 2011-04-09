@@ -35,7 +35,7 @@ When we use $option, we must use 'sName' with tablenames, if the column is not c
 ## Custom Columns  
 [[Example 3: Custom Columns]]   
 When we use $option, we must use 'sName' with tablenames, if the column is not custom.   
-dont use custom columns as first index. 
+
 ```   
       'aoColumns'      : 
       [
