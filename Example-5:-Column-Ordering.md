@@ -16,7 +16,7 @@ For more information about column ordering, check [[http://datatables.net/exampl
 ```
 ## Table Joins  
 [[Example 2: Table Joins]]   
-When we use $option, we must use 'sName' with tablenames, if the column is not custom.
+When we use $option, we must use 'sName' as "tablename.column_name", if the column is not custom.
 ```   
       'aoColumns'      : 
       [
@@ -34,7 +34,7 @@ When we use $option, we must use 'sName' with tablenames, if the column is not c
 
 ## Custom Columns  
 [[Example 3: Custom Columns]]   
-When we use $option, we must use 'sName' with tablenames, if the column is not custom.   
+When we use $option, we must use 'sName' as "tablename.column_name", if the column is not custom.
 
 ```   
       'aoColumns'      : 
