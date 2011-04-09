@@ -11,7 +11,7 @@ to add "Edit" and "Delete" links with some values from the table (for example fr
   `$options["custom_columns"] = $custom_columns;`	   
 
 to add another custom column with 2var : (it returns like: `<a href='user/profile/423'>User_423</a>` )                 
-  `$custom_columns["delete"] = array("<a href='user/profile/$1'>$2</a>",array("id", "username"));`   
+  `$custom_columns["another"] = array("<a href='user/profile/$1'>$2</a>",array("id", "username"));`   
   `$options["custom_columns"] = $custom_columns;`  
    
 
