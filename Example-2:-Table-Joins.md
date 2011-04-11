@@ -1,32 +1,36 @@
 ### Controller setup
-$options["jointables"] is an array that contains which tables and columns will be added. It is going to "function generate" as 4th segment.
+If you want DataTables to fetch data from another table, you can define an array of tablenames containing its columns and foreign key relationship. Like this:
 
- $join["tablename"]["columns"] = array("column1", "column2");   
- $join["tablename"]["fk"] = "test.id = tablename.id";   
- $join["anothertable"]["columns"] = array("column1", "column2");   
- $join["anothertable"]["fk"] = "test.id = anothertable.id";   
- $options["jointables"] = $join;   
-   
+ $join['tablename']['columns'] = array('column1', 'column2');
+ $join['tablename']['fk'] = 'test.id = tablename.id';
+ $join['anothertable']['columns'] = array('column1', 'column2');
+ $join['anothertable']['fk'] = 'test.id = anothertable.id';
+
+You can then pass this array as the optional 4th parameter for our DataTables generator.
 
 Example:
 ```   
-<?php if(!defined("BASEPATH")) exit("No direct script access allowed");
-  class Welcome extends Controller
+<?php if(!defined('BASEPATH')) exit('No direct script access allowed');
+  class Welcome extends CI_Controller
   {
     public function __construct()
     {
       parent::__construct();
     }
+
     public function listener()
     {
-      $table = "test";
-      $columns = array("id", "name", "age", "gender");
-      $index = "id";
-      $join["anothertable"]["columns"] = array("groupname", "anothercolumn");
-      $join["anothertable"]["fk"] = "test.id = anothertable.id";
-      $options["jointables"] = $join;
-      $this->load->library("Datatables");
-      $data['result'] = $this->datatables->generate($table, $columns, $index, $options);
+      $table = 'test';
+      $columns = array('id', 'name', 'age', 'gender');
+      $index = 'id';
+
+      $join['tablename']['columns'] = array('column1', 'column2');
+      $join['tablename']['fk'] = 'test.id = tablename.id';
+      $join['anothertable']['columns'] = array('column1', 'column2');
+      $join['anothertable']['fk'] = 'test.id = anothertable.id';
+
+      $this->load->library('Datatables');
+      $data['result'] = $this->datatables->generate($table, $columns, $index, $join);
       $this->load->view('ajax', $data);
     }
   }
@@ -36,7 +40,7 @@ Example:
 
 
 ### View setup
-You can check [[http://www.datatables.net/examples/]] for more spesific information about setting html and javascript.
+You can check [[http://www.datatables.net/examples/]] for more specific information about setting html and javascript.
 
 ```   
 <div id="dt_example">
