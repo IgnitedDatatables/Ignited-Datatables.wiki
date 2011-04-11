@@ -1,9 +1,8 @@
-
 ### Controller setup
 
 ```   
-<?php if(!defined("BASEPATH")) exit("No direct script access allowed");
-  class Welcome extends Controller
+<?php if(!defined('BASEPATH')) exit('No direct script access allowed');
+  class Welcome extends CI_Controller
   {
     public function __construct()
     {
@@ -11,10 +10,10 @@
     }
     public function listener()
     {
-      $table = "test";
-      $columns = array("id", "name", "age", "gender");
-      $index = "id";
-      $this->load->library("Datatables");
+      $table = 'test';
+      $columns = array('id', 'name', 'age', 'gender');
+      $index = 'id';
+      $this->load->library('Datatables');
       $data['result'] = $this->datatables->generate($table, $columns, $index);
       $this->load->view('ajax', $data);
     }
