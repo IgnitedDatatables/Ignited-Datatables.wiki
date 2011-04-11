@@ -15,6 +15,7 @@ To install the library, copy the libraries/datatables.php file into your applica
 
 ## Requirements
 Codeigniter 2.0+,  
+jQuery  
 Datatables 1.7+
 
 ## License
