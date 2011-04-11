@@ -20,6 +20,7 @@ so for an example with 2 replacements will be something like:
   $custom_columns['another'] = array('<a href="user/profile/$1">$2</a>', array('id', 'username'));`   
   $options['custom_columns'] = $custom_columns;  
 ```
+
 making it look like this `<a href="user/profile/423">johndoe</a>`
 
 Example:
