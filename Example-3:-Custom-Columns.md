@@ -17,7 +17,7 @@ an "Edit" and "Delete" example with replacements would be something like:
 
 so for an example with 2 replacements will be something like:
 ```
-  $custom_columns['another'] = array('<a href="user/profile/$1">$2</a>', array('users.id', 'users.username'));`   
+  $custom_columns['another'] = array('<a href="user/profile/$1">$2</a>', array('users.id', 'users.username'));   
   $options['custom_columns'] = $custom_columns;  
 ```
 
