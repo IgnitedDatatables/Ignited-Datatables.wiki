@@ -39,8 +39,8 @@ Example:
       $columns = array('id', 'name', 'age', 'gender');
       $index = 'id';
 
-      $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('users.id'));   
-      $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('users.id'));   
+      $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('test.id'));   
+      $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('test.id'));   
       $options['custom_columns'] = $custom_columns;	 
 
       $this->load->library('Datatables');
