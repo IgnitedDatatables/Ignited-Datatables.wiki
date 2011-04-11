@@ -1,10 +1,10 @@
 ### Controller setup
-If you want DataTables to fetch data from another table, you can define an array of tablenames containing its columns and foreign key relationship. Like this:
+If you want DataTables to fetch data from another table, you can define an array of tablenames containing its columns and foreign key relationships. Like this:
 
- $join['tablename']['columns'] = array('column1', 'column2');
- $join['tablename']['fk'] = 'test.id = tablename.id';
- $join['anothertable']['columns'] = array('column1', 'column2');
- $join['anothertable']['fk'] = 'test.id = anothertable.id';
+ $join['tablename']['columns'] = array('column1', 'column2');   
+ $join['tablename']['fk'] = 'test.id = tablename.id';   
+ $join['anothertable']['columns'] = array('column1', 'column2');   
+ $join['anothertable']['fk'] = 'test.id = anothertable.id';   
 
 You can then pass this array as the optional 4th parameter for our DataTables generator.
 
