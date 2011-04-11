@@ -1,10 +1,11 @@
 ### Controller setup
 If you want DataTables to fetch data from another table, you can define an array of tablenames containing its columns and foreign key relationships. Like this:
 
- $join['tablename']['columns'] = array('column1', 'column2');   
- $join['tablename']['fk'] = 'test.id = tablename.id';   
- $join['anothertable']['columns'] = array('column1', 'column2');   
- $join['anothertable']['fk'] = 'test.id = anothertable.id';   
+ $joins['tablename']['columns'] = array('column1', 'column2');   
+ $joins['tablename']['fk'] = 'test.id = tablename.id';   
+ $joins['anothertable']['columns'] = array('column1', 'column2');   
+ $joins['anothertable']['fk'] = 'test.id = anothertable.id';   
+ $options['joins'] = $joins;
 
 You can then pass this array as the optional 4th parameter for our DataTables generator.
 
@@ -24,13 +25,14 @@ Example:
       $columns = array('id', 'name', 'age', 'gender');
       $index = 'id';
 
-      $join['tablename']['columns'] = array('column1', 'column2');
-      $join['tablename']['fk'] = 'test.id = tablename.id';
-      $join['anothertable']['columns'] = array('column1', 'column2');
-      $join['anothertable']['fk'] = 'test.id = anothertable.id';
+      $joins['tablename']['columns'] = array('column1', 'column2');
+      $joins['tablename']['fk'] = 'test.id = tablename.id';
+      $joins['anothertable']['columns'] = array('column1', 'column2');
+      $joins['anothertable']['fk'] = 'test.id = anothertable.id';
+      $options['joins'] = $joins;
 
       $this->load->library('Datatables');
-      $data['result'] = $this->datatables->generate($table, $columns, $index, $join);
+      $data['result'] = $this->datatables->generate($table, $columns, $index, $options);
       $this->load->view('ajax', $data);
     }
   }
