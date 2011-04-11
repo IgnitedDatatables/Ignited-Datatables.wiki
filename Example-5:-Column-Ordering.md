@@ -14,6 +14,7 @@ For more information about column ordering, check [[http://datatables.net/exampl
         {'sName': 'age'}
       ],
 ```
+- in reference to: [[Example 1: Basic Usage]] 
 
 
 ## Advanced Usage  
@@ -33,6 +34,7 @@ If we have definitions for $options like when using joins and custom filters, we
         {'sName': 'test.age'}
       ],
 ```
+- in reference to: [[Example 2: Table Joins]], [[Example 3: Custom Columns]], [[Example 4: Custom Filter]]
 
 
 ## Custom Columns  
@@ -52,4 +54,4 @@ For custom columns, 'bSortable' is not applicable so we recommend setting it to 
         {'sName': 'test.age'}
       ],
 ```
-
+- in reference to [[Example 3: Custom Columns]]
