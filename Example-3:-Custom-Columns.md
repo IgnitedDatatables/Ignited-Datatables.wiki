@@ -18,7 +18,7 @@ to add another custom column with 2var : (it returns like: `<a href='user/profil
 Example:
 ```   
 <?php if(!defined("BASEPATH")) exit("No direct script access allowed");
-  class Welcome extends Controller
+  class Welcome extends CI_Controller
   {
     public function __construct()
     {
