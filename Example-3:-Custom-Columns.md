@@ -56,7 +56,7 @@ Example:
 ### View setup
 You can check [[http://www.datatables.net/examples/]] for more spesific information about setting html and javascript.
 
-It is recommended that defining as { 'bSortable' : false } for custom columns.
+It is recommended to define `{ 'bSortable' : false }` for custom columns.
 
 
 ```   
