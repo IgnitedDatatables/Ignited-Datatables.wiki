@@ -21,7 +21,7 @@ so for an example with 2 replacements will be something like:
   $options['custom_columns'] = $custom_columns;  
 ```
 
-making it look like this `<a href="user/profile/423">johndoe</a>`
+making it look like: `<a href="user/profile/423">johndoe</a>`
 
 Example:
 ```   
