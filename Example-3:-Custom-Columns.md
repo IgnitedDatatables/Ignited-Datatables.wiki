@@ -7,19 +7,20 @@ You can add custom columns basically like this :
   $options['custom_columns'] = $custom_columns;  
 ```
 
-an "Edit" and "Delete" example with replacements would be something like (the 2nd parameter which is optional, replaces $1):   
+an "Edit" and "Delete" example with replacements would be something like:   
 ```
   $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('id'));    
   $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('id'));     
   $options['custom_columns'] = $custom_columns;	   
 ```
+~ the 2nd parameter which is an optional array will replace $1 to $n respectively
 
-an example with 2 replacements where it returns something like `<a href="user/profile/423">johndoe</a>`:
+so for an example with 2 replacements will be something like:
 ```
   $custom_columns['another'] = array('<a href="user/profile/$1">$2</a>', array('id', 'username'));`   
   $options['custom_columns'] = $custom_columns;  
 ```
-   
+making it look like this `<a href="user/profile/423">johndoe</a>`
 
 Example:
 ```   
