@@ -37,7 +37,7 @@ If we have definitions for $options like when using joins and custom filters, we
 
 ## Custom Columns  
 
-For custom columns, bSortable must be set to false:
+For custom columns, 'bSortable' is not applicable so we recommend setting it to false :
 ```   
       'aoColumns'      : 
       [
