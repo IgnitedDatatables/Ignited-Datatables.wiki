@@ -9,8 +9,8 @@ You can add custom columns basically like this :
 
 an "Edit" and "Delete" example with replacements would be something like:   
 ```
-  $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('users.id'));    
-  $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('users.id'));     
+  $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('pages.id'));    
+  $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('pages.id'));     
   $options['custom_columns'] = $custom_columns;	   
 ```
 - the 2nd parameter is an optional array that will replace $1 up to $n with values from tableName.columnName
@@ -39,8 +39,8 @@ Example:
       $columns = array('id', 'name', 'age', 'gender');
       $index = 'id';
 
-      $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('test.id'));   
-      $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('test.id'));   
+      $custom_columns['edit'] = array('<a href="testpage/edit/$1">Edit</a>', array('test.id'));   
+      $custom_columns['delete'] = array('<a href="testpage/delete/$1">Delete</a>', array('test.id'));   
       $options['custom_columns'] = $custom_columns;	 
 
       $this->load->library('Datatables');
