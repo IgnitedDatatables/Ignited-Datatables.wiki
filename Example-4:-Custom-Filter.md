@@ -1,5 +1,5 @@
 ### Controller setup
-For custom filtering pass n associative array indexed as custom_filter as the 4th parameter for our DataTables generator like this:   
+For custom filtering, pass an associative array indexed "custom_filter" as the 4th parameter for our DataTables generator like this:   
 ```
 $options['custom_filter'] = 'pages.category = "PC"';   
 ```
