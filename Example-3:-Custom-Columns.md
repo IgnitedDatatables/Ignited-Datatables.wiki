@@ -1,38 +1,47 @@
 ### Controller setup
-$options["custom_columns"] is an array that contains definations for custom columns. It is going to "function generate" as 4th segment.
+You can also make your own custom column definitions using an associative array. You can then pass this array as the optional 4th parameter for our DataTables generator.
 
-You can add custom columns basicly like this :   
-  `$custom_columns["delete"] = array("<a href='#'>Delete</a>");`      
-  `$options["custom_columns"] = $custom_columns;`  
+You can add custom columns basically like this :   
+```
+  $custom_columns['delete'] = array('<a href="#">Delete</a>');      
+  $options['custom_columns'] = $custom_columns;  
+```
 
-to add "Edit" and "Delete" links with some values from the table (for example from id column) :   
-  `$custom_columns["edit"] = array("<a href='pages/edit/$1'>Edit</a>",array("id"));`    
-  `$custom_columns["delete"] = array("<a href='pages/delete/$1'>Delete</a>",array("id"));`     
-  `$options["custom_columns"] = $custom_columns;`	   
+an "Edit" and "Delete" example with replacements would be something like (the 2nd parameter which is optional, replaces $1):   
+```
+  $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('id'));    
+  $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('id'));     
+  $options['custom_columns'] = $custom_columns;	   
+```
 
-to add another custom column with 2var : (it returns like: `<a href='user/profile/423'>User_423</a>` )                 
-  `$custom_columns["another"] = array("<a href='user/profile/$1'>$2</a>",array("id", "username"));`   
-  `$options["custom_columns"] = $custom_columns;`  
+an example with 2 replacements where it returns something like `<a href="user/profile/423">johndoe</a>`:
+```
+  $custom_columns['another'] = array('<a href="user/profile/$1">$2</a>', array('id', 'username'));`   
+  $options['custom_columns'] = $custom_columns;  
+```
    
 
 Example:
 ```   
-<?php if(!defined("BASEPATH")) exit("No direct script access allowed");
+<?php if(!defined('BASEPATH')) exit('No direct script access allowed');
   class Welcome extends CI_Controller
   {
     public function __construct()
     {
       parent::__construct();
     }
+
     public function listener()
     {
-      $table = "test";
-      $columns = array("id", "name", "age", "gender");
-      $index = "id";
-      $custom_columns["edit"] = array("<a href='pages/edit/$1'>Edit</a>",array("id"));   
-      $custom_columns["delete"] = array("<a href='pages/delete/$1'>Delete</a>",array("id"));   
-      $options["custom_columns"] = $custom_columns;	 
-      $this->load->library("Datatables");
+      $table = 'test';
+      $columns = array('id', 'name', 'age', 'gender');
+      $index = 'id';
+
+      $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('id'));   
+      $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('id'));   
+      $options['custom_columns'] = $custom_columns;	 
+
+      $this->load->library('Datatables');
       $data['result'] = $this->datatables->generate($table, $columns, $index, $options);
       $this->load->view('ajax', $data);
     }
