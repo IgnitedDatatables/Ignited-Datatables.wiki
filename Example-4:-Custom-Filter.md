@@ -1,32 +1,38 @@
 ### Controller setup
-$options["custom_filter"] is a string that contains defination for custom filtering. It is going to "function generate" as 4th segment.
+For custom filtering pass n associative array indexed as custom_filter as the 4th parameter for our DataTables generator like this:   
+```
+$options['custom_filter'] = 'pages.category = "PC"';   
+```
 
-`$options["custom_filter"] = "pages.category = 'PC'";`   
-or    
-`$options["custom_filter"] = "users_groups.id = '4'";`  
+or it can also be like:
+```
+$options['custom_filter'] = 'users_groups.id = "4"';  
+```
 
 Example:
 ```   
-<?php if(!defined("BASEPATH")) exit("No direct script access allowed");
+<?php if(!defined('BASEPATH')) exit('No direct script access allowed');
   class Welcome extends CI_Controller
   {
     public function __construct()
     {
       parent::__construct();
     }
+
     public function listener()
     {
-      $table = "test";
-      $columns = array("id", "name", "age", "gender");
-      $index = "id";
-      $options["custom_filter"] = "test.gender = 'Male' OR test.gender = 'M'"; 
-      $this->load->library("Datatables");
+      $table = 'test';
+      $columns = array('id', 'name', 'age', 'gender');
+      $index = 'id';
+
+      $options['custom_filter'] = 'test.gender = "Male" OR test.gender = "M"'; 
+
+      $this->load->library('Datatables');
       $data['result'] = $this->datatables->generate($table, $columns, $index, $options);
       $this->load->view('ajax', $data);
     }
   }
 ?>  
-
 ```
 
 
