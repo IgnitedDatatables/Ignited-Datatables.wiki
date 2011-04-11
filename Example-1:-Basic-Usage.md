@@ -24,7 +24,7 @@
 
 
 ### View setup
-You can check [[http://www.datatables.net/examples/]] for more spesific information about setting html and javascript.
+You can check [[http://www.datatables.net/examples/]] for more specific information about setting html and javascript.
 ```   
 <div id="dt_example">
   <table id="test" class="display">
