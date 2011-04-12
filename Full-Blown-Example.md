@@ -38,7 +38,7 @@ This example generates a table like :
       // Custom Filter Definition: only show users who belong to the Admin group
       $options['custom_filter'] = 'user_groups.group_name = "Admin"';
 
-      $data['result'] = $this->datatables->generate($table, $columns, $index);
+      $data['result'] = $this->datatables->generate($table, $columns, $index, $options);
       $this->load->view('ajax', $data);
     }
   }
