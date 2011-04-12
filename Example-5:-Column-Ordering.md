@@ -1,6 +1,6 @@
 For more information about column ordering, check [[http://datatables.net/examples/server_side/column_ordering.html]]
 
-## Basic Usage (no $options defined)
+### Basic Usage (no $options defined)
   
 ```   
       'aoColumns'      : 
@@ -16,9 +16,7 @@ For more information about column ordering, check [[http://datatables.net/exampl
 ```
 - in reference to: [[Example 1: Basic Usage]] 
 
-
-## Advanced Usage  
-
+### Advanced Usage  
 If we have definitions for $options like when using joins and custom filters, we must set 'sName' with 'tablename.columnname' except for custom columns.
 ```   
       'aoColumns'      : 
@@ -36,9 +34,7 @@ If we have definitions for $options like when using joins and custom filters, we
 ```
 - in reference to: [[Example 2: Table Joins]], [[Example 3: Custom Columns]], [[Example 4: Custom Filter]]
 
-
-## Custom Columns  
-
+### Custom Columns  
 For custom columns, 'bSortable' is not applicable so we recommend setting it to false :
 ```   
       'aoColumns'      : 
