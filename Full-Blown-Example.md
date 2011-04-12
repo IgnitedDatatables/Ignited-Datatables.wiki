@@ -7,33 +7,42 @@ This example generates a table like :
 ╚══════╩════════╩══════════╩═════════════════════╩═══════╝
 ```
 
-## Controller
+### Controller setup
 
 ```
-	function getusers_byajax()
-	{		
-	  $table = "users";
-	  $index = "id";
-	  $columns = array("id", "username", "email");
-	  
-	  //// OPTION JOINS
-	  $joins["user_groups"]["columns"] = array("group_name");
-	  $joins["user_groups"]["fk"] = "users.groupid = user_groups.id";
-	  $options["joins"] = $joins;
+<?php if(!defined('BASEPATH')) exit('No direct script access allowed');
+  class Welcome extends CI_Controller
+  {
+    public function __construct()
+    {
+      parent::__construct();
+    }
 
-	  //// OPTION CUSTOMS
-	  $customs["edit"] = array("<a href='pages/edit/$1'>Edit</a>",array("users.id"));
-	  $customs["delete"] = array("<a href='pages/delete/$1'>Delete</a>",array("users.id"));
-	  $options["custom_columns"] = $customs;
-	  
-	  //// OPTION FILTER -  we can apply filter to show only users. 
-	  $options["custom_filter"] = "user_groups.group_name = 'User' ";
-	  
-	  $this->load->library("Datatables");
-	  $data['result'] = $this->datatables->generate($table, $columns, $index, $options);
-	  echo $data['result'];
-	}
+    public function listener()
+    {		
+      $table = 'users';
+      $columns = array('id', 'username', 'email');
+      $index = 'id';
 
+      // Join Definitions
+      $joins['user_groups']['columns'] = array('group_name');
+      $joins['user_groups']['fk'] = 'users.groupid = user_groups.id';
+      $options['joins'] = $joins;
+
+      // Custom Column Definitions
+      $custom_columns['edit'] = array('<a href="pages/edit/$1">Edit</a>', array('users.id'));
+      $custom_columns['delete'] = array('<a href="pages/delete/$1">Delete</a>', array('users.id'));
+      $options['custom_columns'] = $custom_columns;
+
+      // Custom Filter Definition: Only show users who belong to the Admin group
+      $options['custom_filter'] = 'user_groups.group_name = "Admin"';
+
+      $this->load->library('Datatables');
+      $data['result'] = $this->datatables->generate($table, $columns, $index);
+      $this->load->view('ajax', $data);
+    }
+  }
+?>
 ```
 
 
