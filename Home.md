@@ -13,6 +13,8 @@ To install the library, copy the libraries/datatables.php file into your applica
 [[Example 4: Custom Filter]]    
 [[Example 5: Column Ordering]]    
 
+[[Full Blown Example]]
+
 ## Requirements
 jQuery 1.5.2  
 Codeigniter 2.0+,  
