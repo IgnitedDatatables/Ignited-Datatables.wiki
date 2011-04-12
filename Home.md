@@ -5,7 +5,7 @@ Discuss: [http://codeigniter.com/forums/viewthread/160896/](http://codeigniter.c
 
 ## Requirements
 jQuery 1.5.2+  
-Codeigniter 2.0+,  
+Codeigniter 2.0+  
 Datatables 1.7+
 
 ## Installation
