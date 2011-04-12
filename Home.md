@@ -14,8 +14,8 @@ To install the library, copy the libraries/datatables.php file into your applica
 [[Example 5: Column Ordering]]    
 
 ## Requirements
+jQuery 1.5.2  
 Codeigniter 2.0+,  
-jQuery  
 Datatables 1.7+
 
 ## License
