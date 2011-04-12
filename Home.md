@@ -1,17 +1,17 @@
-# IgnitedDatatables
+## IgnitedDatatables
 Ignited Datatables is a wrapper class/library based on the native Datatables server-side implementation by Allan Jardine found at [[http://datatables.net/examples/data_sources/server_side.html]] for CodeIgniter   
 
 Discuss: [http://codeigniter.com/forums/viewthread/160896/](http://codeigniter.com/forums/viewthread/160896/)   
 
-## Requirements
+### Requirements
 jQuery 1.5+   
 DataTables 1.7+   
 CodeIgniter "Reactor"
 
-## Installation
+### Installation
 To install the library, copy the libraries/datatables.php file into your application/libraries folder.
 
-## Usage
+### Usage and Examples
 [[Example 1: Basic Usage]]  
 [[Example 2: Table Joins]]  
 [[Example 3: Custom Columns]]    
@@ -20,7 +20,7 @@ To install the library, copy the libraries/datatables.php file into your applica
 
 [[Full Blown Example]]
 
-## License
+### License
 ```
 DON'T BE A DICK PUBLIC LICENSE
 
