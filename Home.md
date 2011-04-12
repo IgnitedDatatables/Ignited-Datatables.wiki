@@ -16,7 +16,7 @@ To install the library, copy the libraries/datatables.php file into your applica
 [[Full Blown Example]]
 
 ## Requirements
-jQuery 1.5.2  
+jQuery 1.5.2+  
 Codeigniter 2.0+,  
 Datatables 1.7+
 
