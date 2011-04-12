@@ -1,9 +1,11 @@
-the example generates a table like :    
-
-[ Edit | Delete | Username | Email | Group ]     
- Edit | Delete | johndoe   | johndoe@example.com | User  
-..  
-..  
+This example generates a table like :    
+```
+╔══════╦════════╦══════════╦═════════════════════╦═══════╗
+║ Edit ║ Delete ║ Username ║        Email        ║ Group ║     
+╠══════╬════════╬══════════╬═════════════════════╬═══════╣
+║ Edit ║ Delete ║   john   ║ johndoe@example.com ║ Admin ║ 
+╚══════╩════════╩══════════╩═════════════════════╩═══════╝
+```
 
 ## Controller
 
