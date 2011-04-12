@@ -4,8 +4,8 @@ Ignited Datatables is a wrapper class/library based on the native Datatables ser
 Discuss: [http://codeigniter.com/forums/viewthread/160896/](http://codeigniter.com/forums/viewthread/160896/)   
 
 ## Requirements
-jQuery 1.5+
-DataTables 1.7+
+jQuery 1.5+   
+DataTables 1.7+   
 CodeIgniter "Reactor"
 
 ## Installation
