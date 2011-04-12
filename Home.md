@@ -3,6 +3,11 @@ Ignited Datatables is a wrapper class/library based on the native Datatables ser
 
 Discuss: [http://codeigniter.com/forums/viewthread/160896/](http://codeigniter.com/forums/viewthread/160896/)   
 
+## Requirements
+jQuery 1.5.2+  
+Codeigniter 2.0+,  
+Datatables 1.7+
+
 ## Installation
 To install the library, copy the libraries/datatables.php file into your application/libraries folder.
 
@@ -14,11 +19,6 @@ To install the library, copy the libraries/datatables.php file into your applica
 [[Example 5: Column Ordering]]    
 
 [[Full Blown Example]]
-
-## Requirements
-jQuery 1.5.2+  
-Codeigniter 2.0+,  
-Datatables 1.7+
 
 ## License
 ```
