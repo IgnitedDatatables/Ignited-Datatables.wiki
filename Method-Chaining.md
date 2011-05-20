@@ -4,7 +4,7 @@ Method chaining allows you to simplify your syntax by connecting multiple functi
 function list_all()
 {
   $this->datatables
-    ->select(array('id', 'name', 'age'))
+    ->select('id, name, age, gender')
     ->from('tbl_profile')
     ->using('id')
     ->join('tbl_local', array('country'), 'tbl_profile.local_id = tbl_local.id')
