@@ -1,4 +1,4 @@
-The following functions allow you to build DataTables with minimum configuration.
+The following functions allow you to build DataTables with minimum configuration.  
 Note: If you are using PHP 5 you can use method chaining for more compact syntax. This is described here: [[Method Chaining]]
 
 ### $this->datatables->get($table, $columns, [$index]);
