@@ -4,5 +4,5 @@ If you want DataTables to include data from another table, you can define an a t
 Sets join statement variables.
 
 ```
-$this->datatables->join('mystates', array('state', 'zip'), 'mycountries.state_id = mystates.id');
+$this->datatables->join('mystates', 'state, zip'), 'mycountries.state_id = mystates.id');
 ```
