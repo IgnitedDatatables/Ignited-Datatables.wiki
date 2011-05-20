@@ -17,6 +17,7 @@ To install the library, copy the libraries/datatables.php file into your applica
 [[Custom Columns]]    
 [[Custom Filter]]    
 [[Column Ordering]]    
+[[Method Chaining]]    
 
 [[Full Blown Example]]
 
