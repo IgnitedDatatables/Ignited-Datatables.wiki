@@ -2,7 +2,7 @@ The following functions allow you to build DataTables with minimum configuration
 Note: If you are using PHP 5 you can use method chaining for more compact syntax. This is described here: [[Method Chaining]]
 
 ### $this->datatables->get($table, $columns, [$index]);
-Sets the table, columns, and default index column in which data will be fetched from.
+Sets the table, columns, and default index column in which data will be fetched from.  
 *specifying an index is optional
 
 ```
