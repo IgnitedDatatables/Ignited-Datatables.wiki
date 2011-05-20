@@ -19,8 +19,6 @@ To install the library, copy the libraries/datatables.php file into your applica
 [[Column Ordering]]    
 [[Method Chaining]]    
 
-[[Full Blown Example]]
-
 ### License
 ```
 DON'T BE A DICK PUBLIC LICENSE
