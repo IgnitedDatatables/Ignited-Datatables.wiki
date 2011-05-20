@@ -6,14 +6,14 @@ Sets the table, columns, and default index column in which data will be fetched 
 *specifying an index is optional
 
 ```
-$this->datatables->get('mytable', array('id', 'name', 'age', 'gender'), 'name');
+$this->datatables->get('mytable', 'id, name, age, gender', 'name');
 ```
 
 ### $this->datatables->select($columns);
 Sets which columns to fetch from the specified table.
 
 ```
-$this->datatables->select(array('id', 'name', 'age', 'gender'));
+$this->datatables->select('id, name, age, gender');
 ```
 
 ### $this->datatables->from($table);
