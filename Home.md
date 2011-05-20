@@ -12,11 +12,11 @@ CodeIgniter "Reactor"
 To install the library, copy the libraries/datatables.php file into your application/libraries folder.
 
 ### Usage and Examples
-[[Example 1: Basic Usage]]  
-[[Example 2: Table Joins]]  
-[[Example 3: Custom Columns]]    
-[[Example 4: Custom Filter]]    
-[[Example 5: Column Ordering]]    
+[[Basic Usage]]  
+[[Table Joins]]  
+[[Custom Columns]]    
+[[Custom Filter]]    
+[[Column Ordering]]    
 
 [[Full Blown Example]]
 
