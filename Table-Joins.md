@@ -4,7 +4,7 @@ If you want DataTables to include data from another table, you can define an a t
 Sets join statement variables.
 
 ```
-$this->datatables->join('mystates', 'state, zip'), 'mycountries.state_id = mystates.id');
+$this->datatables->join('mystates', 'mycountries.state_id = mystates.id', 'left');
 ```
 *This function also accepts an optional third parameter for specifying the join type.  
 Click here for more info: http://codeigniter.com/user_guide/database/active_record.html
