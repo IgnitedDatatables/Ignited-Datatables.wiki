@@ -13,6 +13,7 @@ To install the library, copy the libraries/datatables.php file into your applica
 
 ### Usage and Examples
 [[Function Reference]]    
+[[Column Ordering]]    
 [[Method Chaining]]    
 
 ### License
