@@ -51,6 +51,10 @@ Sets additional column variables for editing columns. You can also make your own
 ```
 $this->datatables->edit_column('username', '<a href="profiles/edit/$1">$2</a>', 'id, username');
 ```
+
+### $this->datatables->unset_column();    
+    
+
 ### $this->datatables->generate();
 Builds all the necessary query segments and performs the main query based on results set from chained statements.
 
