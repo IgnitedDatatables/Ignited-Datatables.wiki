@@ -7,7 +7,8 @@ It is required to set 'sName' with 'tablename.columnname' except for custom colu
 [
   {'sName': 'test.gender'},
   {'sName': 'anothertable.anothercolumn'},
-  { 'sName': 'test.id',
+  {
+    'sName'      : 'test.id',
     'bSearchable': false,
     'bVisible'   : false
   },
@@ -22,7 +23,8 @@ For custom columns, 'bSortable' is not applicable so we recommend setting it to 
 ```   
 'aoColumns': 
 [
-  { 'sName': 'test.id',
+  {
+    'sName'      : 'test.id',
     'bSearchable': false,
     'bVisible'   : false
   },
