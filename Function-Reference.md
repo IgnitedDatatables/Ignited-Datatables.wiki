@@ -60,7 +60,7 @@ $this->datatables->edit_column('username', '<a href="profiles/edit/$1">$2</a>', 
     
 
 ### $this->datatables->generate([$charset]);
-Builds all the necessary query segments and performs the main query based on results set from chained statements.
+Builds all the necessary query segments and performs the main query based on results set from chained statements.  
 *charset is optional if you wish to generate results using a different character set other than UTF-8 (default)
 ```
 $this->datatables->generate();
