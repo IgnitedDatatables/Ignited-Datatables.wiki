@@ -3,6 +3,13 @@ Ignited Datatables is a wrapper class/library based on the native Datatables ser
 
 Discuss: [http://codeigniter.com/forums/viewthread/160896/](http://codeigniter.com/forums/viewthread/160896/)   
 
+### Features
+1. Easy to use. Generates json using only a few lines of code.
+2. Support for table joins (left, right, outer, inner, left outer, right outer).
+3. Able to define custom columns, and filters.
+4. Editable custom variables with callback function support.
+5. Supports generation of tables using non utf-8 charsets.
+
 ### Requirements
 jQuery 1.5+   
 DataTables 1.7+   
