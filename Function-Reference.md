@@ -64,6 +64,3 @@ Builds all the necessary query segments and performs the main query based on res
 ```
 $this->datatables->generate();
 ```
-```
-$this->datatables->generate('ISO-8859-1');
-```
