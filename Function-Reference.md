@@ -40,7 +40,8 @@ $this->datatables->where('position != "admin"');
 ```
 $array = array('name' => 'J%', 'status' => 'Single');
 $this->datatables->where($array);
-``` 
+```
+
 ### $this->datatables->filter();
 Sets filtering variable to facilitate custom filters. Adds "(filtered from xxx total entries)" to datatables. Same usage with 'where()' method. 
 ### $this->datatables->add_column($column, $content, [$match_replacement]);
