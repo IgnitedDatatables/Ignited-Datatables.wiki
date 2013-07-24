@@ -1,5 +1,5 @@
 Note: If you are using PHP 5 you can use method chaining for more compact syntax. This is described here: [[Method Chaining]]    
-Click here for more info: http://codeigniter.com/user_guide/database/active_record.html
+Click here for more info: http://ellislab.com/codeigniter/user-guide/database/active_record.html
 
 ### $this->datatables->select($columns);
 Sets which columns to fetch from the specified table.  
@@ -7,7 +7,7 @@ Sets which columns to fetch from the specified table.
 ```
 $this->datatables->select('id, name, age, gender');
 ```
-*This function also accepts an optional second parameter. Click here for more info: [[http://codeigniter.com/user_guide/database/active_record.html]]
+*This function also accepts an optional second parameter. Click here for more info: [[http://ellislab.com/codeigniter/user-guide/database/active_record.html]]
 ### $this->datatables->from($table);
 Sets the primary table in which data will be fetched from.
 
