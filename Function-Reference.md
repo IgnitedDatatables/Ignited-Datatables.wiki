@@ -61,7 +61,7 @@ $this->datatables->edit_column('username', '<a href="profiles/edit/$1">$2</a>', 
 ### $this->datatables->unset_column($column);    
 ### $this->datatables->generate([$output], [$charset]);
 Builds all the necessary query segments and performs the main query based on results set from chained statements.  
-*optional parameter output (default is json) can be set to 'raw' to return an non-paginated array of the aaData and sColumns  
+*optional parameter output (default is json) can be set to 'raw' to return a non-paginated array of the aaData and sColumns  
 *optional parameter charset (default is UTF-8) is used when working with non utf-8 characters for json outputs (may decrease performance and be unstable)
 
 ```
