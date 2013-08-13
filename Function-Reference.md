@@ -73,7 +73,7 @@ $this->datatables->generate('json', 'ISO-8859-1');
 ```
 
 ```
-$reports = $this->datatables->generate('raw');
+$results = $this->datatables->generate('raw');
 $data['aaData'] = $results['aaData'];
 $data['sColumns'] = $results['sColumns'];
 $this->load->view('downloads/csv', $data);
