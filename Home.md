@@ -12,7 +12,7 @@ Discuss: [http://codeigniter.com/forums/viewthread/160896/](http://codeigniter.c
 
 ### Requirements
 jQuery 1.5+   
-DataTables 1.7+   
+DataTables 1.10+   
 CodeIgniter "Reactor"
 
 ### Installation
